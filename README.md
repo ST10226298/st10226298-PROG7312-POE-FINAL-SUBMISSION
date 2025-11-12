@@ -227,25 +227,6 @@ bin\Debug\MuniServicesApp.exe
 7. **Recommendations**: View personalized event suggestions based on your search history
 8. **Double-click**: Double-click any event for a detailed popup view
 
-## Project Structure
-
-```
-MuniServicesApp/
-├── DataStructures/
-│   └── CustomLinkedList.cs      # Custom doubly linked list implementation
-├── Models/
-│   ├── Event.cs                 # Event data model
-│   └── Issue.cs                 # Issue data model
-├── Services/
-│   ├── EventManager.cs          # Singleton service for managing events with advanced data structures
-│   └── IssueManager.cs          # Singleton service for managing issues
-├── Form1.cs/.Designer.cs        # Main menu form
-├── LocalEventsForm.cs/.Designer.cs   # Local events and announcements form
-├── ReportIssuesForm.cs/.Designer.cs  # Issue reporting form
-├── ViewReportsForm.cs/.Designer.cs   # Reports dashboard form
-├── Program.cs                   # Application entry point
-└── App.config                   # Configuration file
-```
 
 ## Custom Data Structure
 
