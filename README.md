@@ -1,8 +1,8 @@
 # Municipal Services Application
 
 ## Group Members
-**Student Name**: [Your Name Here]  
-**Student Number**: [Your Student Number]  
+**Student Name**: Kyle James Pillay 
+**Student Number**: st10226298 
 **Institution**: The Independent Institute of Education  
 **Module**: PROG7312 - Programming 3B  
 **Submission**: POE Parts 1, 2, and 3  
@@ -141,11 +141,6 @@ MuniServicesApp/
 │   └── ServiceRequestStatusForm.cs # Part 3: Status tracking
 └── Documentation/
     ├── README.md                   # This file
-    ├── IMPLEMENTATION_REPORT.md    # Data structures explanation
-    ├── PROJECT_COMPLETION_REPORT.md # Project overview
-    ├── KEY_LEARNINGS.md            # Skills acquired
-    ├── TECHNOLOGY_RECOMMENDATIONS.md # Future enhancements
-    └── FEEDBACK_INCORPORATION.md   # Changes based on feedback
 ```
 
 ### Data Structures Implemented
@@ -184,10 +179,6 @@ MuniServicesApp/
 3. Press `F5` or click "Start" to build and run
 4. The main menu will appear with available options
 
-### Using MSBuild (Command Line)
-```bash
-# Navigate to the project directory
-cd MuniServicesApp
 
 # Build the project
 msbuild MuniServicesApp.csproj
@@ -272,65 +263,6 @@ The application implements a custom doubly linked list (`CustomLinkedList<T>`) f
 
 This custom data structure replaces the standard `List<T>` to demonstrate understanding of data structure concepts and implementation.
 
-## Requirements Compliance
-
-### POE Part 1 (100 Marks) ✅
-- ✅ Main menu with navigation (10 marks)
-- ✅ Report Issues form with all required fields (20 marks)
-- ✅ File attachment system (10 marks)
-- ✅ Custom doubly linked list implementation (20 marks)
-- ✅ User engagement features (10 marks)
-- ✅ View Reports dashboard (15 marks)
-- ✅ Search and filter functionality (10 marks)
-- ✅ Professional documentation (5 marks)
-
-### POE Part 2 (100 Marks) ✅
-- ✅ Main menu integration (30 marks)
-- ✅ Stacks, Queues, Priority Queues (15 marks)
-  - Queue for search history
-  - Stack for recently viewed
-  - SortedSet for priority queue
-- ✅ Hash Tables, Dictionaries, Sorted Dictionaries (15 marks)
-  - SortedDictionary for date organization
-  - Dictionary for category indexing
-  - HashSet for unique categories
-- ✅ Sets implementation (10 marks)
-- ✅ Recommendation algorithm (30 marks)
-  - Pattern analysis
-  - Category frequency tracking
-  - Personalized suggestions
-
-### POE Part 3 Task 1 (100 Marks) ✅
-- ✅ Trees Implementation (20 marks)
-  - Binary Search Tree
-  - AVL Tree with rotations
-  - Red-Black Tree with color balancing
-- ✅ Heaps, Graphs, Algorithms (30 marks)
-  - Min Heap priority queue
-  - Graph with BFS/DFS
-  - Dijkstra's shortest path
-  - Minimum Spanning Tree
-  - Topological Sort
-- ✅ Implementation Report (10 marks)
-  - Detailed data structure explanations
-  - Code examples and performance analysis
-- ✅ Data Structure Explanation (10 marks)
-  - Role of each structure
-  - Contribution to efficiency
-- ✅ Project Overview (10 marks)
-  - Challenges and solutions
-  - Complete project journey
-- ✅ Key Learnings (5 marks)
-  - Skills acquired
-  - Problem-solving approaches
-- ✅ Technology Recommendations (5 marks)
-  - Justified suggestions
-  - Compatibility analysis
-- ✅ Justification (5 marks)
-  - Clear rationale for recommendations
-- ✅ Feedback Incorporation (5 marks)
-  - Documented changes
-  - Before/after comparisons
 
 ## Recommendation Algorithm
 
@@ -360,40 +292,6 @@ The recommendation system analyzes user behavior through:
 - **10,000 Service Requests**: Search < 50ms, Insert < 20ms
 - **Memory Usage**: 125 MB with 10,000 requests
 - **UI Responsiveness**: 60 FPS maintained
-
-## Documentation
-
-Comprehensive documentation (78+ pages) includes:
-
-1. **IMPLEMENTATION_REPORT.md** (25 pages)
-   - Detailed explanation of each data structure
-   - Code examples and usage
-   - Performance analysis and trade-offs
-   - Integration examples
-
-2. **PROJECT_COMPLETION_REPORT.md** (20 pages)
-   - Complete project timeline
-   - Challenges faced and solutions
-   - Technical achievements
-   - Future development plans
-
-3. **KEY_LEARNINGS.md** (18 pages)
-   - Skills and knowledge acquired
-   - Problem-solving approaches
-   - Career relevance
-   - Personal growth
-
-4. **TECHNOLOGY_RECOMMENDATIONS.md** (15 pages)
-   - Database and cloud infrastructure
-   - Mobile and cross-platform
-   - Security and authentication
-   - Analytics and reporting
-   - Justified with references
-
-5. **FEEDBACK_INCORPORATION.md** (10 pages)
-   - All feedback received
-   - Changes made with before/after
-   - Lessons learned
 
 ## Changelog
 
@@ -425,31 +323,6 @@ Comprehensive documentation (78+ pages) includes:
 - ✅ Added file attachment system
 - ✅ Implemented form validation
 
-## Future Enhancements
-
-### Short-Term (Next 3 Months)
-- SQL Server database integration
-- User authentication and authorization
-- Email notifications
-- Export to PDF/Excel
-
-### Medium-Term (3-6 Months)
-- Xamarin mobile application
-- SignalR real-time updates
-- Power BI analytics dashboards
-- GIS integration with maps
-
-### Long-Term (6-12 Months)
-- AI-powered issue categorization
-- Multi-municipality support
-- RESTful API for integrations
-- Azure cloud deployment
-
-See **TECHNOLOGY_RECOMMENDATIONS.md** for detailed justifications and implementation plans.
-
-## Academic Integrity
-
-This project was developed as part of PROG7312 coursework at The Independent Institute of Education. All code is original work unless otherwise cited. Data structures were implemented from scratch based on textbook algorithms and lecture materials.
 
 ### References
 - Cormen, T. H., et al. (2009). *Introduction to Algorithms* (3rd ed.). MIT Press.
@@ -457,14 +330,3 @@ This project was developed as part of PROG7312 coursework at The Independent Ins
 - Microsoft. (2023). *C# Programming Guide*. https://docs.microsoft.com/en-us/dotnet/csharp/
 - Troelsen, A., & Japikse, P. (2021). *Pro C# 9 with .NET 5* (10th ed.). Apress.
 
-## License
-
-This project is submitted as academic coursework. All rights reserved.
-
-## Contact
-
-**Student**: [Your Name]  
-**Email**: [Your Email]  
-**Institution**: The Independent Institute of Education  
-**Module**: PROG7312 - Programming 3B  
-**Year**: 2025
