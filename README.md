@@ -3,7 +3,7 @@
 ## Group Members
 **Student Name**: Kyle James Pillay 
 **Student Number**: st10226298 
-**Institution**: The Independent Institute of Education  
+**Institution**: The Independent Institute of Education Varisty College
 **Module**: PROG7312 - Programming 3B  
 **Submission**: POE Parts 1, 2, and 3  
 
